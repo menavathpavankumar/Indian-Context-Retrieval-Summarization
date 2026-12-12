@@ -1,0 +1,89 @@
+=== File: 1784881079-0989.jpg ===
+Language: Hindi + English | Script: Mixed
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+on कलम के Fp मर
+हरि है
+Tee ont
+==================================================
+
+=== File: button_app_store.png ===
+Language: English | Script: Latin
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+# Download on the
+@ App Store
+==================================================
+
+=== File: flyout_72dpi._V270092858_.png ===
+Language: English | Script: Latin
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+amazonfresh
+Groceries & fresh produce
+delivered to your door
+Shop now >
+==================================================
+
+=== File: history in hindi apnaupsc.in.jpg ===
+Language: Hindi | Script: Devanagari
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+प्राचीन एवं
+मध्यकालीन
+भारत का
+इतिहास
+संघ एवं राज्य लोक सेवा आयोग द्वारा
+==================================================
+
+=== File: lord-rama-and-sita-story-hindi.jpg ===
+Language: Hindi + English | Script: Mixed
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+भगवान राम
+१ और सीता जी
+की जन्म से मृत्यु
+तक की कट्टानी
+(www .jagatgururampalji.org) agatgururampalji.org
+==================================================
+
+=== File: MendelNewThistleLogo.png ===
+Language: Unknown | Script: Unknown
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+
+==================================================
+
+=== File: newsletter-header-red.jpg ===
+Language: Hindi + English | Script: Mixed
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+न : b Er Lope ai Tne हक क नम आज
+sy | | History grows your वो एकता
+==================================================
+
+=== File: unesco_archives_white.png ===
+Language: English | Script: Latin
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+il tt } UNESCO
+SRLUEL ¢ Archives
+United Nations +
+Educational Senivioand
+‘Cultured Organization»
+==================================================
+
+=== File: yourprime-widget-piv-fallback._V310089192_.jpg ===
+Language: English | Script: Latin
+Extraction Method: OCR_REQUIRED
+Text Extracted:
+prime
+Amazon Prime zo A
+includes Prime Video gy ww <
+Unlimited steaming Za Zee
+of thousands of titles (FAP e| a, ,
+at no additional cost J A ze he
+Explore Prime Vid — INN
+xplore Prime Video
+==================================================
+

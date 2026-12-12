@@ -1,0 +1,61 @@
+# Task 3: English & Devanagari OCR & Text Preparation - Progress Checklist
+
+## Phase 1: Classical Baseline 
+- [x] **Project Setup**
+  - [x] Define module boundaries and repository structure.
+  - [x] Configure virtual environment and base dependencies.
+- [x] **Direct Text Extraction**
+  - [x] HTML Parsing (BeautifulSoup) with boilerplate/tag stripping.
+  - [x] Native PDF Extraction (PyMuPDF) for digital documents.
+- [x] **Classical OCR Pipeline**
+  - [x] Tesseract OCR integration with `hin`, `san`, and `eng` language packs.
+  - [x] Multi-PSM Strategy (Page Segmentation Modes 3, 6, 4) for varying text blocks.
+- [x] **Advanced OpenCV Preprocessing**
+  - [x] Grayscale conversion and Adaptive Resizing.
+  - [x] Median Blur Denoising (removing speckles/noise).
+  - [x] 3-Path Strategy: Global Otsu Thresholding (for uniform lighting).
+  - [x] 3-Path Strategy: Adaptive Gaussian Thresholding (for uneven lighting/vignettes).
+  - [x] Quality Scoring mechanism to automatically select the best preprocessing path.
+- [x] **Text Normalization**
+  - [x] Unicode NFC Normalization (critical for composing Devanagari matras).
+  - [x] OCR artifact cleanup (stripping false borders `|`, `=`, `-` and junk lines).
+  - [x] Line break repair and whitespace collapse.
+- [x] **Script & Language Detection**
+  - [x] Unicode block regex detection (Latin vs. Devanagari vs. Mixed).
+  - [x] Integration with `langdetect` for baseline ISO codes.
+  - [x] Custom linguistic heuristics (Double Danda, Halants).
+  - [x] Hindi stopword analysis to prevent Sanskrit false-positives.
+- [x] **Pipeline Orchestration**
+  - [x] Automated router based on file extension and PDF text-layer density.
+  - [x] Batch processing script capable of handling the entire `data/` directory.
+  - [x] Categorized output routing (`batch_ocr_results.txt`, `html_results`, `pdf_results`).
+
+## Phase 2: Neural Architecture & Final Integration (Post-Mid-Eval)
+- [x] **Transformer-based Recognition (Surya OCR)**
+  - [x] Integrated Surya OCR (`surya-ocr`) as the transformer-based OCR engine.
+  - [x] Dual-engine support: CLI flag `--engine tesseract` vs `--engine transformer`.
+  - [x] Native Devanagari (Hindi) + English support via Vision Transformer architecture.
+- [x] **Near-Duplicate Detection (MinHash LSH)**
+  - [x] Implemented `deduplicator.py` using `datasketch` MinHash LSH.
+  - [x] Integrated deduplication directly into `extract_and_prepare()` pipeline.
+  - [x] Configurable Jaccard similarity threshold via `--dedup-threshold`.
+- [x] **Advanced Lexical Language Detection**
+  - [x] Upgraded `linguistics.py` with morphological markers (Nuqta, Avagraha, Visarga).
+  - [x] Consolidated language detection: `main.py` now uses `linguistics.py` (replacing old `detector.py`).
+- [x] **Passage Chunking & Provenance**
+  - [x] `chunk_into_passages()` splits text into ~250-word overlapping passages.
+  - [x] Each passage carries per-page provenance (`page_number`, `source_file`).
+  - [x] Unique `passage_id` for every chunk (e.g., `doc12_p3_chunk1`).
+- [x] **OCR Confidence Scoring & Reliability Flags**
+  - [x] Per-passage OCR confidence scores (0-100 scale) in output JSON.
+  - [x] Reliability flags: `HIGH` (>=80%), `MEDIUM` (>=60%), `LOW` (<60%).
+  - [x] Document-level `avg_ocr_confidence` summary statistic.
+- [x] **Task 4 Handoff & Pipeline Hardening**
+  - [x] Finalized standard JSON schema output format (Metadata + Provenance).
+  - [x] Individual per-document JSON files in `output/` directory.
+  - [x] Master `pipeline_summary.json` for batch overview.
+- [x] **Formal Evaluation Suite**
+  - [x] `evaluate.py` script with automated CER/WER benchmarking via `jiwer`.
+  - [x] Side-by-side Tesseract vs Transformer comparison table.
+  - [x] Per-script (Latin vs Devanagari) average metrics breakdown.
+  - [ ] Ground-truth `.gt.txt` transcription files for test images (create manually).

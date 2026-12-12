@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Generated output (reproducible)
+output/
+
+# Misc
+output.txt
+test_devanagari.jpg

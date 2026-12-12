@@ -1,0 +1,12 @@
+PyMuPDF
+pdfplumber
+pytesseract
+langdetect
+beautifulsoup4
+opencv-python
+numpy
+Pillow
+datasketch
+jiwer
+surya-ocr
+easyocr
